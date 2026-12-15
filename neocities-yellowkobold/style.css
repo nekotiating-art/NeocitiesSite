@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Mynerve&display=swap');
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap" rel="stylesheet">
+/* TITLE AND TEXT STYLING*/
+/*Deleting this section makes everything stop working, don't ask me why*/
+html, body {
+    margin: 0;
+    padding: 0;
+    background-color: #f9ffe3;
+}
+
+html, body {
+  background-color: #f9ffe3;
+}
+
+.container_inner {
+  display: grid;
+  grid-template-columns: auto auto;
+  padding: 50px;
+  border-radius: 25px;
+  gap: 15px;
+}
+.container_inner div {
+  background-color: #ffeb92;
+  border: 0px solid black;
+  padding: 10px;
+  font-size: 30px;
+  text-align: center;
+  border-radius: 25px;
+}
+
+h2 {
+  color: white;
+  text-align: center;
+  font-family: "Mynerve", cursive;
+  font-weight: 600;
+  font-style: normal;
+}
+
+button {
+  background-color: #acd64e;
+  border-radius: 25px;
+  border: 0px;
+  color: white;
+  padding: 15px 22px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+  margin: 12px 35px;
+}
+
+.sidebar-image {
+  margin-top: auto;
+}
+
+.row::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.column {
+  float: left;
+  box-sizing: border-box; 
+  padding: 0px;
+}
+
+/* LEFT NAVIGATION BAR */
+.sidebar {
+  position: fixed;
+  top: 0;
+  box-sizing: border-box;
+  width: 300px; 
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  margin-left: 0;
+  flex-shrink: 0;
+  background-color: #93b757;
+  background-image: url('navbar_pattern.png')
+}
+
+/* Right Main Content Area */
+.main-content {
+  float: left;
+  box-sizing: border-box;
+  width: calc(100% - 300px); 
+  margin-left: 300px;
+}
+
+.container {
+  position: relative;
+  text-align: center;
+  color: white;
+  display: inline-block; 
+  width: 100%;
+}
+
+.container {
+  display: grid;
+  grid-template-areas: "stack";
+  text-align: center;
+  color: white;
+  width: 100%;
+}
+
+/* Background Color */
+.two-column-layout {
+  background-color: #f9fccf;
+  border-radius: 25px;
+  margin-bottom: 20px;
+}
+
+.text-column {
+  padding: 0px 30px;
+}
+
+.container > * {
+  grid-area: stack;
+}
+
+.blog_container {
+  width: 50%
+  margin: 0 auto;
+}
+
+.container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.centered {
+  align-self: center;
+  text-align: center;
+  font-family: "Mynerve", cursive;
+  font-weight: 600;
+  font-size: 40px;
+  font-style: normal;
+}
+
+.content-box {
+  background-color: red
+  border: 2px solid #e3d9cb;
+  border-radius: 16px;   
+  padding: 20px;
+  width: 300px;             
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05); 
+  color: #5a4a42;
+}
+
+.banner {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/*CONTAINER FOR BLOG PAGE*/
+.container_inner_blog {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr); 
+    gap: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.container_inner_blog div {
+    background-color: #ffeaa7; 
+    border-radius: 50px; 
+    padding: 15px 20px; 
+    text-align: center; 
+    font-size: 18px;
+    font-weight: bold;
+    color: #2d3436;
+}
+
+/* CONTAINER FOR HOME PAGE*/
+.container_inner_home {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 15px; 
+    max-width: 1500px;
+    margin: 0 auto;
+    font-family: 'Cause'
+}
+
+.container_inner_home div {
+    background-color: #ffeaa7; 
+    border-radius: 50px; 
+    padding: 15px 20px; 
+    text-align: center; 
+    font-size: 18px;
+    font-weight: bold;
+    color: #2d3436; 
+}
+
+.blog_img {
+  border-radius: 50%;
+}
+
+blog_title {
+  color: navy;
+  text-indent: 30px;
+  text-transform: uppercase;
+}
+
+.image-column img {
+    height: 400px;
+}
+
+.image-column2 img {
+    height: 400px;
+    width: 300px;
+}

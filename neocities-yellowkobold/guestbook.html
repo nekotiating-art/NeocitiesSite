@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Page</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Mynerve&display=swap" rel="stylesheet">
+  </head>
+  <body>
+  
+    <div id="sidebar-container"></div>
+<script>
+  fetch('sidebar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('sidebar-container').innerHTML = data;
+    });
+</script>
+  
+  <!-- CONTENT STARTS HERE -->
+  <main class="column main-content">
+  <div class="container">
+  <img src="banner2.png" style="width:100%;" class="banner">
+  <div class="centered"><h2 style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+          -1px 1px 0 #000, 1px 1px 0 #000; color: white;">Sign the Guestbook!</div>
+</div>
+
+<center><p style="font-family: 'Cause';">If you like my website and would like to leave a comment or a mysterious note, feel free to do so below! It'd make me really happy :)
+
+<iframe 
+  src="https://yellowkobold.atabook.org/" 
+  title="My Guestbook" 
+  width="100%" 
+  height="600px" 
+  style="border: none;">
+</iframe>
+  </body>
+</html>

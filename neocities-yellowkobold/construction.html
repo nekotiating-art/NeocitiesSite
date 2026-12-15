@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Mynerve&display=swap" rel="stylesheet">
+    
+    <style>
+      .blog_title {
+          color: black;
+          font-family: 'Cause';
+          font-size: 35px;
+      }
+    </style>
+  </head>
+  <body>
+   <div id="sidebar-container"></div>
+<script>
+  fetch('sidebar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('sidebar-container').innerHTML = data;
+    });
+</script>
+  
+  <!-- CONTENT STARTS HERE -->
+<main class="column main-content">
+  <div class="container">
+  <img src="banner2.png" style="width:100%;" class="banner">
+  <div class="centered"><h2 style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+          -1px 1px 0 #000, 1px 1px 0 #000; color: white;">Oops! Road Work Ahead</div>
+        
+  </div>
+  
+</div>
+<center><p style="font-family: 'Cause';">This page is under construction! Please excuse our mess. Actually, hold on a minute. Where did my screwdriver go? And that cement? And that orphan source of radiation? Hmm. Well, I'm sure that's nothing to worry about.<br><br>
+<img src="wip.png">
+
+  </body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Original Characters</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Mynerve&display=swap" rel="stylesheet">
+    <style>
+      .blog_container {  
+      width: 80%;
+      margin: 0 auto; /* This centers the container */
+   }
+    </style>
+  </head>
+  <body>
+  
+  <div id="sidebar-container"></div>
+<script>
+  fetch('sidebar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('sidebar-container').innerHTML = data;
+    });
+</script>
+  
+  <!-- CONTENT STARTS HERE -->
+<main class="column main-content">
+  <div class="container">
+  <img src="banner2.png" style="width:100%;" class="banner">
+  <div class="centered"><h2 style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+          -1px 1px 0 #000, 1px 1px 0 #000; color: white;">My Characters</div>
+  </div>
+
+A gallery of my art in its various forms. Major WIP.
+
+Illustration
+
+Emojis
+
+Pokemon Sprites
+  
+  </body>
+</html>

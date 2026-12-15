@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Yap yap yap yap yap...</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Mynerve&display=swap" rel="stylesheet">
+    <style>
+      .blog_container {  
+      width: 80%;
+      margin: 0 auto; /* This centers the container */
+   }
+    </style>
+  </head>
+  <body>
+   <div id="sidebar-container"></div>
+<script>
+  fetch('sidebar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('sidebar-container').innerHTML = data;
+    });
+</script>
+  
+  <!-- CONTENT STARTS HERE -->
+<main class="column main-content">
+  <div class="container">
+  <img src="banner2.png" style="width:100%;" class="banner">
+  <div class="centered"><h2 style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+          -1px 1px 0 #000, 1px 1px 0 #000; color: white;">Yap yap yap yap yap...</div>
+  </div>
+
+<div class="blog_container"> 
+<center><h1 style="font-family: 'Cause';">Blog Entry Title</h1>
+<p style="font-family: 'Cause'; color:#BFACA8;" >Date Published</p> 
+<p style="font-family: 'Cause';">Hello! Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.</p>
+</div>

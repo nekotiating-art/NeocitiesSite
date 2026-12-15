@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Blog</title>
+    <link href="/style.css" rel="stylesheet" type="text/css" media="all">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Mynerve&display=swap" rel="stylesheet">
+    
+    <style>
+      .blog_title {
+          color: black;
+          font-family: 'Cause';
+          font-size: 35px;
+      }
+    </style>
+  </head>
+  <body>
+   <div id="sidebar-container"></div>
+<script>
+  fetch('sidebar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('sidebar-container').innerHTML = data;
+    });
+</script>
+  
+  <!-- CONTENT STARTS HERE -->
+<main class="column main-content">
+  <div class="container">
+  <img src="banner2.png" style="width:100%;" class="banner">
+  <div class="centered"><h2 style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+          -1px 1px 0 #000, 1px 1px 0 #000; color: white;">My Blog</div>
+        
+  </div>
+  
+</div>
+<center><img src="sunny_talk.png" width="700"><br>
+<p style="font-family: 'Cause';"><a href="https://youtu.be/p_rJLI3tuTw?si=JqYDxKRUfKuuXZBF">Nyanyame</a>
+
+<p class="blog_title"> Latest Blog</p>
+<div class="container_inner_blog">
+  <div><a href="https://yellowkobold.neocities.org/blog_autism" style="font-family: 'Cause';">Autism & Living Undiagnosed</a><br>
+  <p style="font-family: 'Cause';">10/1/2026</p>
+  </div></div>
+
+<p class="blog_title"> Previous Blogs</p>
+<div class="container_inner_blog">
+  <div><a href="https://yellowkobold.neocities.org/blog_ChoosingNeocities" style="font-family: 'Cause';">Choosing Neocities in 2026</a><br>
+  <p style="font-family: 'Cause';">8/20/2026</p>
+  </div>
+<p style="font-family: 'Cause';">That's all for now folks!
+
+  </body>
+</html>

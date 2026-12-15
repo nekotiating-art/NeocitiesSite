@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<!-- This is for the title of the webpage-->
+<head>
+<title>A Yellow Kobold's Canvas</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Mynerve&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cause:wght@100..900&display=swap" rel="stylesheet">
+</head>
+
+<!-- SITE STARTS HERE-->
+<body>
+<body style="margin:0;padding:0">
+
+<!-- SIDE BAR-->
+<div class="row">
+  <div id="sidebar-container"></div>
+<script>
+  fetch('sidebar.html')
+    .then(response => response.text())
+    .then(data => {
+      document.getElementById('sidebar-container').innerHTML = data;
+    });
+</script>
+
+  <!-- Right Column: MAIN SITE CONTENT -->
+  <main class="column main-content">
+  <div class="container">
+  <img src="banner2.png" style="width:100%;" class="banner">
+  <div class="centered"><h2 style="text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+          -1px 1px 0 #000, 1px 1px 0 #000; color: white;">Welcome to My Silly Site!</div>
+</div>
+    <h1>Majorly under construction, ignore LMAO</h1>
+    <img src="wip.png">
+    *construction noises*
+    THINGS I WANT TO ADD:(This space will be a link to Sunny's info I think)<br>
+  - Web Rings<br>
+  - Treasure Hoard (Plushies, collectibles, etc, that I own and want to show off)<br>
+  - Interest list(Favorite characters, video games, movies, books, etc)<br>
+  - Art FAQ (softwares, etc)<br>
+  - Update my gallery with art I've made<br>
+  - Warning page to show this place is NOT mobile friendly, trigger/content warnings, etc. <br>
+  - Fix the issue where the header will slide over the sidebar if the page's horizontal content is wider than the banner<br>
+  - Personal pages about Buddhism, being trans, etc<br>
+  - Add a tab button just for Sunny lol<br>
+  - Page just for Toast
+<!-- MAIN SITE CONTENT BOXES -->   
+<div class="container_inner_home">
+  <div><p style="font-family: 'Cause';"> Sunny Info Here<br>
+  Meet my silly kobold self, Sunny!
+  </div>
+  
+  <div>
+  Put treasure hoard links here
+  </div>
+  
+  <div>
+  Interest list here
+  </div>
+  
+  <div>
+  Personal pages for Buddhism, philosophy, trans journey, etc, here
+  </div>
+  
+  <div>
+  Web Rings / Other stamps?
+  </div>
+  
+  <div>
+  toast page link here
+  </div>
+</p>
+    </div>
+  </div>
+</div>
+
+  </main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<!-- This is for the title of the webpage-->
+<head>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Mynerve&display=swap');
+  @import url('https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Mynerve&display=swap');
+
+ body {
+    margin: 0;
+    padding: 0;
+    font-family: "Cause", sans-serif;
+    background-color: #f6efaf;
+  }
+
+  .navigation_bar {
+    background-color: #d35e5e;
+    background-image: url('navbar_pattern.png');
+    display: block;
+    width: 15%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    overflow: auto;
+    z-index: 1;
+  }
+
+  .navigation_bar img {
+    display: block;
+    margin: 5px;
+    padding: 5px;
+    width: 90%;
+  }
+
+  .main_content {
+    margin-left: 15%;
+    width: 85%;
+    box-sizing: border-box;
+    padding: 0;
+  }
+
+  .banner {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  .banner_text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-family: "Mynerve", cursive;
+    font-size: 50px;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+                -1px 1px 0 #000, 1px 1px 0 #000;
+  }
+
+  .banner_container {
+    position: relative;
+    width: 100%;
+  }
+
+h2 {
+  text-align: center;
+  padding: 5px;
+  font-family: "Mynerve", cursive;
+  font-size: 30px;
+  text-shadow: -1px -1px 0 #000, 1px -1px 0 #000,
+          -1px 1px 0 #000, 1px 1px 0 #000; color: white;
+}
+
+.frontpage_container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-gap: 20px;
+  padding: 20px;
+}
+
+.frontpage_box {
+  background-color: #f0d889;
+  padding: 30px;
+  border-radius: 8px;
+  text-align: center;
+}
+</style>
+</head>
+
+<!-- SITE STARTS HERE-->
+<body>
+<!-- LEFT NAVIGATION BAR FOR THE SITE-->
+  <div class="navigation_bar">
+    <h2>A Yellow Kobold's Canvas</h2>
+    <img src="Home_Button.png">
+    <img src="About_Button.png">
+    <img src="Gallery_Button.png">
+    <img src="Guest_Button.png">
+
+    <img src="neocities.png" style="position: absolute; bottom: 10px; left: 10px;">
+  </div>
+
+<!-- SITE CONTENT-->
+  <div class="main_content">
+    <div class="banner_container">
+    <img class="banner" src="banner2.png">
+    <div class="banner_text">Welcome to My Silly Website!</div></div>
+    <img src="sunnygif.png" style="display:block; margin-left:auto; margin-right:auto; width:30%;">
+    <p style="text-align: center; padding: 0px 20px;">Welcome to my site! I'm River, an American trans furry artist.
+       This is a place where I share my art, thoughts, and my love for all things both silly & serious. I've been creating art online
+        since around 2010, originally on DeviantArt. I started this site as a way to escape from the chaotic, algorithmic world of the modern internet
+         and return to a more authentic & sincere web. I hope you enjoy your stay!</p>
+
+        <div class="frontpage_container">
+              <div class="frontpage_box">Sunny Info Here</div>
+              <div class="frontpage_box">Headworld Info Here</div>
+              <div class="frontpage_box">Art Info Here</div>
+              <div class="frontpage_box">Blog & Personal Page Info like Buddhism, philosophy, journeys, etc</div>
+              <div class="frontpage_box">Toast Page</div>
+              <div class="frontpage_box">Web Rings & Stamps</div>
+        </div>
+  </div>
+</div>
+
+</body>
+</html>
